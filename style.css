@@ -1,0 +1,74 @@
+*{
+    margin: 0;
+    padding: 0;
+     text-align: center; /* pure ke pure document ko text align center */
+}
+h1{
+    background-color: #32012F;
+    color: #E2DFD0;
+    height: 4rem;
+    text-align: center;
+    text-decoration: underline;
+    display: flex;
+    justify-content: center; /* we an also use line-height propery to take text on center */
+    align-items: center;
+}
+.choice{
+    height:165px;
+    width: 165px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+.choice:hover{
+    cursor: pointer;
+    background-color: #32012F;
+
+}
+img{
+    height:150px;
+    width: 150px;
+    object-fit: cover; /* images blur yaa compress hoke aati h toh ye property use krna */
+    border-radius: 50%;
+
+}
+.choices{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 3rem;   /* gap means 3 images ke bich ka gap badhaya*/
+    margin-top: 6rem;
+
+}
+.score-board{                 /*this is our container of score*/
+    display: flex;
+    justify-content: center; 
+    align-items: center;
+    font-size: 1.5rem;
+    margin-top: 3rem;
+    gap: 3rem;
+}
+#user-score, #comp-score{
+    font-size: 2.8rem;
+}
+
+#msg{
+    background-color: #32012F;
+    font-size: 1.8rem;
+    color: peachpuff;
+    display: inline;
+    padding: 0.6rem;
+    border-radius: 10px;
+
+}
+.msg-container{
+    margin-top: 3rem;
+}
+#msg:hover{
+    cursor: pointer;
+    background-color: #BB8493;
+    color: #32012F;
+    
+}
